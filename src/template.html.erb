@@ -54,7 +54,7 @@
 
       <section class="papers-section" id="publications" aria-labelledby="papers-title">
         <div class="section-heading"><div class="section-index">03 <span>/</span> Papers</div><div><p class="eyebrow">Selected publications</p><h2 id="papers-title">Recent work, in print.</h2></div></div>
-        <% ['Conference paper', 'Journal article', 'Workshop paper'].each do |category| %>
+        <% ['Conference paper', 'Journal article', 'Workshop paper', 'Preprint paper'].each do |category| %>
           <div class="paper-group">
             <h3 class="paper-group-title"><%= category %></h3>
             <div class="paper-list"><% site['publications'].select { |paper| paper['category'] == category }.each do |paper| %><% blog = (site['blogs'] || []).find { |entry| entry['paper'] == paper['bibtex'] } %><article class="paper <%= category.downcase.gsub(' ', '-') %>"><div class="paper-year"><%= paper['year'] %><span><%= paper['category'] %></span></div><div class="paper-content"><h3><a href="<%= paper['paper'] %>"><%= paper['title'] %> <span aria-hidden="true">↗</span></a></h3><p><%= paper['description'] %></p><a class="paper-link" href="<%= paper['paper'] %>">Read paper <span>→</span></a><a class="bibtex-link" href="assets/publications.bib#<%= paper['bibtex'] %>">BibTeX <span>↓</span></a><% if blog %><a class="blog-link" href="blogs/<%= blog['slug'] %>/">Blog <span>→</span></a><% end %></div></article><% end %></div>
