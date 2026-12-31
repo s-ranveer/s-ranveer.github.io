@@ -49,7 +49,7 @@ publications:
     year: 2026
     title: A Neurosymbolic Approach for Explainable Early Diagnosis of Alzheimer's Disease
     description: An automated pipeline that extracts clinically relevant variables from audio recordings to construct a Bayesian Network and reason about Alzheimer's disease progression markers.
-    paper: https://arxiv.org/abs/2607.29530
+    paper: https://proceedings.mlr.press/v357/singh26a.html
     bibtex: singh2026neurosymbolic
   - category: Conference paper
     year: 2026
