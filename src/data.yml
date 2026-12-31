@@ -33,6 +33,12 @@ research:
       text: Studying multi-agent domains where states and actions are defined by objects and their relations, creating richer but exponentially larger problem spaces.
 
 publications:
+  - category: Preprint paper
+    year: 2026
+    title: A Neurosymbolic Approach for Constructing Planning Domain Models from Clinical Narratives
+    description: A framework for constructing PPDDLs from clinical narratives such as surgical notes
+    paper: https://arxiv.org/abs/2608.21186
+    bibtex: singh2026nspin
   - category: Conference paper
     year: 2026
     title: Dynamic Structural Causal Modeling for Sleep
